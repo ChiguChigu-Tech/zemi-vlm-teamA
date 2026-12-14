@@ -1,0 +1,129 @@
+{
+  "samples": 720,
+  "steps": 1200,
+  "validation": 72,
+  "reconstruction_mse": 0.0046078599989414215,
+  "used_codes": 64,
+  "codebook_size": 64,
+  "perplexity": 4.750504493713379,
+  "i2t_before": 0.0,
+  "losses": [
+    [
+      0,
+      4.6143,
+      4.9041,
+      4.5436,
+      4.8571
+    ],
+    [
+      200,
+      0.0274,
+      0.7465,
+      0.252,
+      0.8002
+    ],
+    [
+      400,
+      0.0075,
+      0.2986,
+      0.1224,
+      0.3477
+    ],
+    [
+      600,
+      0.0031,
+      0.2669,
+      0.1159,
+      0.2562
+    ],
+    [
+      800,
+      0.0019,
+      0.2587,
+      0.1039,
+      0.2137
+    ],
+    [
+      1000,
+      0.0013,
+      0.2699,
+      0.0779,
+      0.2284
+    ],
+    [
+      1200,
+      0.0012,
+      0.2653,
+      0.0773,
+      0.2078
+    ]
+  ],
+  "t2t_exact": 1.0,
+  "i2t_exact": 0.8472222089767456,
+  "t2i_mse": 0.008608730509877205,
+  "i2i_mse": 0.006341408472508192,
+  "edit_color_accuracy": 1.0,
+  "background_mse": 0.0030503340531140566,
+  "examples": [
+    [
+      "t2t",
+      "t2t the circle on the left is red a",
+      "red circle on the left",
+      "red circle on the left"
+    ],
+    [
+      "t2t",
+      "t2t the square on the left is green a",
+      "green square on the left",
+      "green square on the left"
+    ],
+    [
+      "t2t",
+      "t2t the triangle on the left is blue a",
+      "blue triangle on the left",
+      "blue triangle on the left"
+    ],
+    [
+      "t2t",
+      "t2t the square on the right is red a",
+      "red square on the right",
+      "red square on the right"
+    ],
+    [
+      "t2t",
+      "t2t the triangle on the right is green a",
+      "green triangle on the right",
+      "green triangle on the right"
+    ],
+    [
+      "i2t",
+      "image 0",
+      "a red circle on the left",
+      "a red circle on the left"
+    ],
+    [
+      "i2t",
+      "image 4",
+      "a green square on the left",
+      "a green square on the left"
+    ],
+    [
+      "i2t",
+      "image 8",
+      "a blue triangle on the left",
+      "a blue triangle on the left"
+    ],
+    [
+      "i2t",
+      "image 12",
+      "a red square on the right",
+      "a red square on the right"
+    ],
+    [
+      "i2t",
+      "image 16",
+      "a green triangle on the right",
+      "a green circle on the left"
+    ]
+  ]
+}
