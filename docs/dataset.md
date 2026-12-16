@@ -42,8 +42,8 @@
 | 生成方法 | Python で自動生成。64 × 64 px、RGB、PNG 形式 |
 | 背景 | 白一色。影・テクスチャなし |
 | 色（8色） | 赤、青、緑、黄、オレンジ、紫、ピンク、黒。色ごとに RGB 値を固定 |
-| 図形（6種類） | 円、正方形、三角形、星形、ハート形、長方形 |
-| 大きさ・回転 | 回転前の外接矩形の長辺を12～20 px の範囲でランダムに設定。一部の図形を −15°～＋15° 回転 |
+| 図形（5種類） | 円、正方形、三角形、ハート形、長方形 |
+| 大きさ・回転 | 回転前の外接矩形の長辺を18～24 px の範囲でランダムに設定。一部の図形を −15°～＋15° 回転 |
 | 配置 | 座標はランダム。回転後も物体同士が重ならず、画像からはみ出さないようにする |
 
 ### 学習用画像の内訳（暫定）
@@ -77,15 +77,15 @@
 
 | 表現 | サンプル画像の上から2段目、左端の画像に対応する英文 |
 | --- | --- |
-| 基本形 | A purple star on the left and a pink heart on the right. |
-| 位置を先に示す | On the left is a purple star. On the right is a pink heart. |
-| 説明の順番を変える | A pink heart is on the right, and a purple star is on the left. |
+| 基本形 | A purple triangle on the left and a pink heart on the right. |
+| 位置を先に示す | On the left is a purple triangle. On the right is a pink heart. |
+| 説明の順番を変える | A pink heart is on the right, and a purple triangle is on the left. |
 
 I2T では基本形を正解文に使う。T2I では3種類から入力文を選び、評価時には学習に使わなかった言い回しも試す。
 
 ### I2I の編集例
 
-編集指示の例：Change the purple star to green.
+編集指示の例：Change the purple triangle to green.
 
 - 同じ色・形の物体が複数ある場合は、指示に位置を加える。位置を加えても対象を特定できない場合は、別の物体を選ぶ。
 - 対象のマスク内だけを別の色に変更する。形・位置・大きさ・回転角度、他の物体、背景は元のままにする。
