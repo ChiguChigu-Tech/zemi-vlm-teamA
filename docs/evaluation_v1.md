@@ -2,6 +2,12 @@
 
 学習コードや従来の評価スクリプトを変更せず、配布済みの ZIP を読み取ります。チームの VQVAE と UnifiedModel 形式のチェックポイントを使用します。異なる構造の VQ-GAN には別途読み込みの対応が必要です。
 
+## Colab
+
+[学習・評価ノートブックを開く](https://colab.research.google.com/github/takalabo/zemi-vlm-teamA-2026/blob/feature/ka/notebooks/colab_run.ipynb)
+
+マイドライブ直下に dataset_v1.zip のショートカットを置きます。ベースライン学習後に「評価の準備」を実行し、VQ・T2T・I2T・T2I・I2I を個別に実行できます。
+
 ## ローカル
 
 Python 3.10 以上、PyTorch 2.6 以上、NumPy、Pillow、Matplotlib を使用します。リポジトリのルートで実行します。
