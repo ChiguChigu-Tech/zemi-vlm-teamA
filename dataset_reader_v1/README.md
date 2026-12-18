@@ -1,6 +1,6 @@
 # A班 共通データセット v1 の読み込み
 
-既存の `dataset_v1.zip` をそのまま使います。画像の再生成や内側の ZIP の展開は不要です。データ本体は別途共有します。このツール単体で読み込みを試せます。チームの学習スクリプトはまだこのデータに切り替わっていません。
+既存の `dataset_v1.zip` をそのまま使います。画像の再生成や内側の ZIP の展開は不要です。データ本体は別途共有します。このツール単体で読み込みを試せます。学習への接続方法は[プロジェクトの README](../README.md) を参照してください。
 
 ## Google Colab
 
@@ -14,24 +14,24 @@
 
 Python 3.10 以上を推奨します。チーム環境に NumPy と Pillow があれば追加インストールは不要です。VQ バッチに限り PyTorch も必要です。
 
-1. `feature/ka` の `dataset_reader_v1` フォルダと `dataset_v1.zip` を同じ階層に置きます。ZIP の展開は不要です。
-2. その親フォルダで次を実行します。
+1. `dataset_v1.zip` をリポジトリ外に置き、下記のコマンドでファイルの場所を指定します。ZIP の展開は不要です。
+2. リポジトリのルートで次を実行します。
 
 ```sh
 python -m pip install numpy pillow
-python dataset_reader_v1/check_data.py
+python dataset_reader_v1/check_data.py ../dataset_v1.zip
 ```
 
 別の場所にある ZIP または展開済みの `dataset_v1` フォルダは `python dataset_reader_v1/check_data.py "D:/data/dataset_v1.zip"` のように指定できます。ZIP 利用時のキャッシュはホームの `.cache/zemi-vlm-teamA/` です。
 
 ## Python から使う
 
-親フォルダで実行する例です。Colab の場合はサンプル内で作成済みの `ds` を利用できます。
+リポジトリのルートで実行する例です。Colab の場合はサンプル内で作成済みの `ds` を利用できます。
 
 ```python
 from dataset_reader_v1 import TeamData
 
-with TeamData("dataset_v1.zip") as ds:
+with TeamData("../dataset_v1.zip") as ds:
     item = ds.get("train-00001", masks=True)
     print(item["captions"], item["objects"])
     example = ds.example("i2i")

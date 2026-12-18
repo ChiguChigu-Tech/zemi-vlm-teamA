@@ -241,4 +241,3 @@ class TeamData:
         else:
             text = row["captions"][0]
         return dict(kind=task, imgs=imgs, text=text)
-
