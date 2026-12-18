@@ -12,6 +12,8 @@
 
 ## 共通データ v1（チケット 4・6・7）
 
+[共通データでの5項目評価とタスク別の実行手順](docs/evaluation_v1.md)
+
 配布済みの `dataset_v1.zip` を使います。[PC・Colab での読み込み手順](dataset_reader_v1/README.md) を参照してください。ZIP はリポジトリ外に置けます。従来の学習コマンドは引き続き単一図形のベースラインを使います。共通データでの学習は [PR #4](https://github.com/takalabo/zemi-vlm-teamA-2026/pull/4) で扱います。
 
 ![物体数別の作例。各枠の内側が1枚の画像](docs/images/samples.png)
