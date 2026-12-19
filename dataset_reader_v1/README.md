@@ -5,7 +5,7 @@
 ## Google Colab
 
 1. 共有された `dataset_v1.zip` を右クリックし、Google ドライブの「マイドライブ」直下にショートカットを追加します。閲覧権限が必要です。
-2. [Colab_Drive.ipynb](https://colab.research.google.com/github/takalabo/zemi-vlm-teamA-2026/blob/feature/ka/dataset_reader_v1/Colab_Drive.ipynb) を Colab で開きます。読み込みコードはノートブックに含まれています。標準の場所ならそのまま「すべてのセルを実行」し、Drive への接続を許可してください。
+2. [Colab_Drive.ipynb](https://colab.research.google.com/github/takalabo/zemi-vlm-teamA-2026/blob/main/dataset_reader_v1/Colab_Drive.ipynb) を Colab で開きます。読み込みコードはノートブックに含まれています。標準の場所ならそのまま「すべてのセルを実行」し、Drive への接続を許可してください。
 3. 別のフォルダを使う場合だけ先頭の入力欄を変更します。マイドライブ内なら `A班/dataset_v1.zip`、共有ドライブなら `/content/drive/Shareddrives/ドライブ名/フォルダ/dataset_v1.zip` のように指定します。ブラウザの共有 URL ではなくファイルのパスです。
 
 初回に Drive からランタイム内の一時ディスクへコピーし、データだけを展開・照合します。ピーク時は約 500 MB の空き容量が必要です。同じランタイムではキャッシュを再利用します。ランタイムが破棄されたら再実行してください。Drive の元ファイルは変更しません。

@@ -4,7 +4,7 @@
 
 ## Colab
 
-[学習・評価ノートブックを開く](https://colab.research.google.com/github/takalabo/zemi-vlm-teamA-2026/blob/feature/ka/notebooks/colab_run.ipynb)
+[学習・評価ノートブックを開く](https://colab.research.google.com/github/takalabo/zemi-vlm-teamA-2026/blob/main/notebooks/colab_run.ipynb)
 
 マイドライブ直下に dataset_v1.zip のショートカットを置きます。ベースライン学習後に「評価」直下の共通設定セルを実行し、VQ・T2T・I2T・T2I・I2I を個別に実行できます。
 
